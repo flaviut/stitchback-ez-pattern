@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="479.1741"
+   height="1763.0974"
+   viewBox="0 0 479.1741 1763.0974"
+   sodipodi:docname="partf.svg"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#111111"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.89417153"
+     inkscape:cx="458.525"
+     inkscape:cy="790.11686"
+     inkscape:window-width="1871"
+     inkscape:window-height="1418"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="g2" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1"
+     transform="translate(-2301.6618,156.11635)">
+    <g
+       id="g2">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="M 2477.1035,1604.1723 2303.96,1540.906 c 73.6743,-267.3947 88.6433,-588.55664 97.2353,-868.04271 9.3686,-304.74761 27.8834,-827.1015 27.8834,-827.1015 l 349.8281,0.49425 c 0,0 -14.9915,524.26549 -27.7786,820.0832 -12.787,295.81771 -140.9406,717.51736 -274.0247,937.83306 z"
+         id="path2"
+         sodipodi:nodetypes="ccscczc" />
+      <text
+         xml:space="preserve"
+         style="font-style:italic;font-size:266.667px;line-height:1.25;font-family:'Noto Sans Gujarati';-inkscape-font-specification:'Noto Sans Gujarati Italic';text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#d5ffe6;fill-opacity:1;stroke-width:0.999999"
+         x="2569.1296"
+         y="597.91187"
+         id="text1"><tspan
+           id="tspan1"
+           x="2569.1296"
+           y="597.91187"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:266.667px;font-family:'Courier New';-inkscape-font-specification:'Courier New Bold';fill:#d5ffe6;fill-opacity:1;stroke-width:0.999999"
+           sodipodi:role="line">F</tspan></text>
+    </g>
+  </g>
+</svg>

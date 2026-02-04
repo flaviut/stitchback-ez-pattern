@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="304.35425mm"
+   height="506.23843mm"
+   viewBox="0 0 304.35425 506.23843"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   sodipodi:docname="parth.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#111111"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.65566779"
+     inkscape:cx="1245.2953"
+     inkscape:cy="838.07686"
+     inkscape:window-width="3436"
+     inkscape:window-height="1418"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(4594.2249,2112.6978)">
+    <rect
+       style="fill:none;stroke:#1a1a1a;stroke-width:0.462492;stroke-opacity:1"
+       id="rect1"
+       width="303.89175"
+       height="505.77594"
+       x="-4593.9937"
+       y="-2112.4666" />
+    <text
+       xml:space="preserve"
+       style="font-style:italic;font-size:70.5556px;line-height:1.25;font-family:'Noto Sans Gujarati';-inkscape-font-specification:'Noto Sans Gujarati Italic';text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#d5ffe6;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1"
+       x="-4433.0371"
+       y="-1838.3455"
+       id="text2"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         x="-4433.0371"
+         y="-1838.3455"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:70.5556px;font-family:'Courier New';-inkscape-font-specification:'Courier New Bold';fill:#d5ffe6;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1">H</tspan></text>
+  </g>
+</svg>
